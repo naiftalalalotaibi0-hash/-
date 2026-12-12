@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8"><title>ROBLOX FINDER</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">ROBLOX <b>FINDER</b></a><nav><a href="#search">البحث</a><a href="#features">المميزات</a><button class="btn ghost" id="authBtn">دخول / حساب جديد</button><span id="memberArea" class="hidden"></span></nav></header>
+<main class="container">
+  <section class="hero" id="search"><div class="eyebrow">ROBLOX PLAYER EXPLORER</div><h1>اكتشف حسابات <span>Roblox</span></h1><p>ابحث عن لاعب وشوف معلوماته العامة وأصدقاءه وأفاتاره.</p>
+    <form id="searchForm" class="searchbar"><input id="usernameInput" maxlength="20" placeholder="اكتب Roblox Username" autocomplete="off" required><button class="btn primary">ابحث الآن</button></form><div id="searchMessage" class="muted" aria-live="polite"></div>
+  </section>
+  <section id="profileSection" class="panel hidden">
+    <div class="profile-head"><img id="avatar" class="avatar" alt="Avatar"><div class="profile-info"><div class="eyebrow">PLAYER PROFILE</div><h2 id="displayName"></h2><p id="username" class="muted"></p><p id="description" class="description"></p><div class="chips"><span id="userId"></span><span id="createdAt"></span></div></div></div>
+    <div class="actions"><button class="btn primary" id="favoriteBtn">☆ أضف للمفضلة</button><button class="btn" id="cardBtn">بطاقة اللاعب و QR</button><button class="btn" id="reportBtn">طباعة التقرير</button></div>
+    <div id="profileCard" class="profile-card hidden"><div><img id="cardAvatar" class="card-avatar" alt=""><h3 id="cardName"></h3><p id="cardUsername" class="muted"></p><small id="cardId"></small></div><img id="qrImage" class="qr" alt="QR code"></div>
+    <div class="tabs"><button class="tab active" data-tab="friends">الأصدقاء</button><button class="tab" data-tab="outfits">الأزياء المحفوظة</button></div>
+    <div id="friendsTab"><div class="section-title"><h3>أصدقاء اللاعب</h3><span id="friendsCount" class="muted"></span></div><div id="friendsGrid" class="grid"><p class="muted">اضغط تحميل الأصدقاء لعرض القائمة.</p></div><button class="btn" id="loadFriends">تحميل الأصدقاء</button></div>
+    <div id="outfitsTab" class="hidden"><div class="section-title"><h3>Saved Outfits</h3></div><div id="outfitsGrid" class="grid"><p class="muted">اضغط تحميل الأزياء للتحقق من توفرها.</p></div><button class="btn" id="loadOutfits">تحميل الأزياء المحفوظة</button><p class="tiny muted">قد لا تتيح Roblox الأزياء المحفوظة لكل الحسابات عبر واجهاتها العامة.</p></div>
+  </section>
+  <section id="features" class="feature-grid"><article class="feature"><b>Friends Explorer</b><p>أسماء الأصدقاء وصور أفاتاراتهم إذا كانت القائمة متاحة.</p></article><article class="feature"><b>Saved Outfits</b><p>محاولة عرض الأزياء المحفوظة المتاحة علناً.</p></article><article class="feature"><b>Profile Card</b><p>بطاقة لاعب ورمز QR يفتح صفحة Roblox.</p></article><article class="feature"><b>Player Report</b><p>طباعة صفحة معلومات اللاعب أو حفظها PDF.</p></article></section>
+  <section id="accountPanel" class="panel hidden"><div class="section-title"><h3>حسابي</h3><span id="roleLabel" class="pill"></span></div><div class="actions"><button class="btn" id="favoritesBtn">مفضلتي</button><button class="btn" id="historyBtn">عمليات البحث</button><a class="btn hidden" id="adminLink" href="/admin">لوحة الإدارة</a><button class="btn danger" id="logoutBtn">تسجيل الخروج</button></div><div id="accountData"></div></section>
+</main>
+<div id="authModal" class="modal hidden"><div class="modal-box"><button class="close" id="closeModal">×</button><h2>حساب ROBLOX FINDER</h2><p class="muted">هذا حساب للموقع فقط، وليس حساب Roblox.</p><div class="field"><label>اسم المستخدم</label><input id="authUsername" autocomplete="username" maxlength="20"></div><div class="field"><label>كلمة المرور</label><input id="authPassword" type="password" autocomplete="current-password"></div><div class="actions"><button class="btn primary" id="loginBtn">تسجيل الدخول</button><button class="btn" id="registerBtn">إنشاء حساب</button></div><div id="authMessage" class="muted"></div></div></div>
+<footer>ROBLOX FINDER · يستخدم البيانات العامة المتاحة من Roblox. لا تدخل كلمة مرور Roblox هنا.</footer>
+<script src="/app.js"></script>
+</body></html>
